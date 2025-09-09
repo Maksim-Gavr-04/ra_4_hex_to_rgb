@@ -32,16 +32,16 @@ function HexToRgb() {
   };
 
   return (
-    <div className='hex-to-rgb' style={ { backgroundColor: backgroundColorValue } }>
+    <div className='hex-to-rgb' style={{ backgroundColor: backgroundColorValue }}>
       <div className='hex-to-rgb__box'>
         <input
           className='hex-to-rgb__input'
           type='text'
-          maxLength={ 7 }
-          onChange={ onInputChange }
+          maxLength={7}
+          onChange={onInputChange}
           placeholder='Введите hex...'
         />
-        <input className='hex-to-rgb__output' value={ outputValue } disabled />
+        <input className='hex-to-rgb__output' value={outputValue} disabled />
       </div>
     </div>
   );
